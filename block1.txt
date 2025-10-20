@@ -1,0 +1,7 @@
+{
+    "Block": 1,
+    "Nonce": 285873,
+    "Tx": "$: 50 From Alice To Bob",
+    "Prev": "0",
+    "Hash": "000091b1892019327a124e908950d485f82a5a041d79eba48cd761a5fd3e7f65"
+}
